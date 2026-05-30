@@ -1,0 +1,134 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+@theme {
+    /* Colors */
+    --color-surface-container-lowest: #0a0e14;
+    --color-secondary-fixed-dim: #00e639;
+    --color-error: #ffb4ab;
+    --color-tertiary-fixed: #f8d8ff;
+    --color-on-primary: #003739;
+    --color-primary-fixed: #63f7ff;
+    --color-background: #10141a;
+    --color-on-secondary-container: #007117;
+    --color-surface-container-high: #262a31;
+    --color-primary: #e9feff;
+    --color-surface: #10141a;
+    --color-tertiary-container: #f5d1ff;
+    --color-error-container: #93000a;
+    --color-tertiary-fixed-dim: #ebb2ff;
+    --color-outline-variant: #3a494a;
+    --color-on-primary-fixed: #002021;
+    --color-inverse-on-surface: #2d3137;
+    --color-on-secondary: #003907;
+    --color-secondary: #ecffe3;
+    --color-inverse-surface: #dfe2eb;
+    --color-primary-fixed-dim: #00dce5;
+    --color-on-tertiary-fixed-variant: #74009f;
+    --color-on-tertiary-fixed: #320047;
+    --color-surface-variant: #31353c;
+    --color-inverse-primary: #00696e;
+    --color-on-primary-container: #006c71;
+    --color-surface-tint: #00dce5;
+    --color-secondary-container: #13ff43;
+    --color-surface-dim: #10141a;
+    --color-outline: #849495;
+    --color-surface-bright: #353940;
+    --color-on-tertiary: #520072;
+    --color-on-error-container: #ffdad6;
+    --color-tertiary: #fff8fb;
+    --color-surface-container-highest: #31353c;
+    --color-on-surface-variant: #b9caca;
+    --color-on-tertiary-container: #9c00d6;
+    --color-on-error: #690005;
+    --color-surface-container-low: #181c22;
+    --color-on-secondary-fixed: #002203;
+    --color-on-secondary-fixed-variant: #00530e;
+    --color-primary-container: #00f5ff;
+    --color-surface-container: #1c2026;
+    --color-on-surface: #dfe2eb;
+    --color-secondary-fixed: #72ff70;
+    --color-on-background: #dfe2eb;
+    --color-on-primary-fixed-variant: #004f53;
+
+    /* Spacing */
+    --spacing-margin-desktop: 48px;
+    --spacing-container-max: 1200px;
+    --spacing-margin-mobile: 16px;
+    --spacing-base: 8px;
+    --spacing-gutter: 24px;
+
+    /* Fonts */
+    --font-headline-md: "JetBrains Mono", monospace;
+    --font-label-caps: "JetBrains Mono", monospace;
+    --font-body-lg: "Inter", sans-serif;
+    --font-display-hero: "JetBrains Mono", monospace;
+    --font-code-sm: "JetBrains Mono", monospace;
+    --font-headline-lg: "JetBrains Mono", monospace;
+    --font-display-hero-mobile: "JetBrains Mono", monospace;
+    --font-body-md: "Inter", sans-serif;
+
+    /* Custom Text Sizes + Line Height */
+    --text-headline-md: 24px;
+    --text-headline-md--line-height: 32px;
+    --text-label-caps: 12px;
+    --text-label-caps--line-height: 16px;
+    --text-body-lg: 18px;
+    --text-body-lg--line-height: 28px;
+    --text-display-hero: 48px;
+    --text-display-hero--line-height: 1.1;
+    --text-display-hero--letter-spacing: -0.02em;
+    --text-code-sm: 14px;
+    --text-code-sm--line-height: 20px;
+    --text-headline-lg: 32px;
+    --text-headline-lg--line-height: 40px;
+    --text-display-hero-mobile: 32px;
+    --text-display-hero-mobile--line-height: 1.2;
+    --text-body-md: 16px;
+    --text-body-md--line-height: 24px;
+}
+
+@layer utilities {
+    .grid-bg {
+        background-image:
+            linear-gradient(to right, rgba(58, 73, 74, 0.1) 1px, transparent 1px),
+            linear-gradient(to bottom, rgba(58, 73, 74, 0.1) 1px, transparent 1px);
+        background-size: 32px 32px;
+    }
+
+    .glow-pulse {
+        animation: pulse-glow 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+
+    .typing-cursor::after {
+        content: '|';
+        animation: blink 1s step-start infinite;
+        color: #00dce5;
+    }
+}
+
+html.light {
+    filter: invert(1) hue-rotate(180deg);
+}
+
+html.light img, 
+html.light video {
+    filter: invert(1) hue-rotate(180deg);
+}
+
+@keyframes pulse-glow {
+    0%, 100% {
+        box-shadow: 0 0 20px rgba(0, 220, 229, 0.2);
+    }
+
+    50% {
+        box-shadow: 0 0 40px rgba(0, 220, 229, 0.5);
+    }
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}

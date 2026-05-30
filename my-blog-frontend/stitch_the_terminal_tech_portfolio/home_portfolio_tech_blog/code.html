@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IT Engineer &amp; Builder</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#0a0e14",
+                        "secondary-fixed-dim": "#00e639",
+                        "error": "#ffb4ab",
+                        "tertiary-fixed": "#f8d8ff",
+                        "on-primary": "#003739",
+                        "primary-fixed": "#63f7ff",
+                        "background": "#10141a",
+                        "on-secondary-container": "#007117",
+                        "surface-container-high": "#262a31",
+                        "primary": "#e9feff",
+                        "surface": "#10141a",
+                        "tertiary-container": "#f5d1ff",
+                        "error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ebb2ff",
+                        "outline-variant": "#3a494a",
+                        "on-primary-fixed": "#002021",
+                        "inverse-on-surface": "#2d3137",
+                        "on-secondary": "#003907",
+                        "secondary": "#ecffe3",
+                        "inverse-surface": "#dfe2eb",
+                        "primary-fixed-dim": "#00dce5",
+                        "on-tertiary-fixed-variant": "#74009f",
+                        "on-tertiary-fixed": "#320047",
+                        "surface-variant": "#31353c",
+                        "inverse-primary": "#00696e",
+                        "on-primary-container": "#006c71",
+                        "surface-tint": "#00dce5",
+                        "secondary-container": "#13ff43",
+                        "surface-dim": "#10141a",
+                        "outline": "#849495",
+                        "surface-bright": "#353940",
+                        "on-tertiary": "#520072",
+                        "on-error-container": "#ffdad6",
+                        "tertiary": "#fff8fb",
+                        "surface-container-highest": "#31353c",
+                        "on-surface-variant": "#b9caca",
+                        "on-tertiary-container": "#9c00d6",
+                        "on-error": "#690005",
+                        "surface-container-low": "#181c22",
+                        "on-secondary-fixed": "#002203",
+                        "on-secondary-fixed-variant": "#00530e",
+                        "primary-container": "#00f5ff",
+                        "surface-container": "#1c2026",
+                        "on-surface": "#dfe2eb",
+                        "secondary-fixed": "#72ff70",
+                        "on-background": "#dfe2eb",
+                        "on-primary-fixed-variant": "#004f53"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "48px",
+                        "container-max": "1200px",
+                        "margin-mobile": "16px",
+                        "base": "8px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["JetBrains Mono"],
+                        "label-caps": ["JetBrains Mono"],
+                        "body-lg": ["Inter"],
+                        "display-hero": ["JetBrains Mono"],
+                        "code-sm": ["JetBrains Mono"],
+                        "headline-lg": ["JetBrains Mono"],
+                        "display-hero-mobile": ["JetBrains Mono"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-hero": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "code-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-hero-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .grid-bg {
+            background-image: 
+                linear-gradient(to right, rgba(58, 73, 74, 0.1) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(58, 73, 74, 0.1) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+        
+        .glow-pulse {
+            animation: pulse-glow 4s infinite alternate;
+        }
+        
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 10px rgba(0, 220, 229, 0.1); }
+            100% { box-shadow: 0 0 30px rgba(0, 220, 229, 0.3); }
+        }
+
+        .typing-cursor::after {
+            content: '|';
+            animation: blink 1s step-start infinite;
+            color: #00dce5;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body-md min-h-screen flex flex-col antialiased selection:bg-primary-fixed-dim selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-background/70 backdrop-blur-xl border-b border-outline-variant bg-surface-container-lowest/80 transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary-fixed-dim tracking-tight">
+                sys_admin_v1.0
+            </div>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="text-primary-fixed-dim border-b-2 border-primary-fixed-dim pb-1 font-headline-md text-headline-md hover:text-primary-fixed-dim hover:underline decoration-secondary-fixed-dim underline-offset-8 transition-colors duration-200" href="#">About</a>
+<a class="text-on-surface-variant hover:text-primary-fixed-dim transition-colors duration-200 font-headline-md text-headline-md hover:underline decoration-secondary-fixed-dim underline-offset-8" href="#">Work</a>
+<a class="text-on-surface-variant hover:text-primary-fixed-dim transition-colors duration-200 font-headline-md text-headline-md hover:underline decoration-secondary-fixed-dim underline-offset-8" href="#">Blog</a>
+<a class="text-on-surface-variant hover:text-primary-fixed-dim transition-colors duration-200 font-headline-md text-headline-md hover:underline decoration-secondary-fixed-dim underline-offset-8" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button aria-label="Toggle Dark Mode" class="text-secondary-fixed-dim hover:text-primary-fixed-dim transition-colors duration-200">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow pt-[80px] grid-bg relative overflow-hidden flex flex-col justify-center items-center min-h-[921px]">
+<!-- Faint Glow Background Element -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary-fixed-dim/5 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16 flex flex-col items-center text-center">
+<!-- Terminal Header -->
+<div class="w-full max-w-3xl bg-surface-container border border-outline-variant rounded shadow-lg overflow-hidden glow-pulse mb-12">
+<!-- Terminal Titlebar -->
+<div class="bg-surface-container-high px-4 py-2 border-b border-outline-variant flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-error"></div>
+<div class="w-3 h-3 rounded-full bg-[#f1fa8c]"></div>
+<div class="w-3 h-3 rounded-full bg-secondary-fixed-dim"></div>
+<div class="ml-4 font-code-sm text-code-sm text-on-surface-variant opacity-70">bash - 80x24</div>
+</div>
+<!-- Terminal Content -->
+<div class="p-6 md:p-8 text-left">
+<h1 class="font-display-hero-mobile md:font-display-hero text-display-hero-mobile md:text-display-hero mb-4">
+<span class="text-secondary-fixed-dim">root@portfolio:~$</span> <br class="md:hidden"/> <span>name_here</span>
+</h1>
+<div class="font-headline-lg text-headline-lg text-on-surface-variant min-h-[48px]">
+<span class="text-outline-variant">&gt; </span><span class="typing-cursor" id="typewriter"></span>
+</div>
+</div>
+</div>
+<!-- CTAs -->
+<div class="flex flex-col sm:flex-row gap-4 mb-16">
+<a class="px-8 py-3 bg-primary-fixed-dim/10 text-primary-fixed-dim border border-primary-fixed-dim rounded font-headline-md text-headline-md glow-pulse hover:bg-primary-fixed-dim/20 transition-all duration-300" href="#">
+                    See My Work
+                </a>
+<a class="px-8 py-3 border border-outline-variant text-on-surface rounded font-headline-md text-headline-md hover:border-primary-fixed-dim hover:text-primary-fixed-dim transition-all duration-300" href="#">
+                    Read Blog
+                </a>
+</div>
+<!-- Floating Tech Stack Badges -->
+<div class="flex flex-wrap justify-center gap-3 max-w-2xl">
+<span class="px-3 py-1 bg-surface-container-high border border-outline-variant rounded font-code-sm text-code-sm text-on-surface">Linux</span>
+<span class="px-3 py-1 bg-surface-container-high border border-outline-variant rounded font-code-sm text-code-sm text-on-surface">Docker</span>
+<span class="px-3 py-1 bg-surface-container-high border border-outline-variant rounded font-code-sm text-code-sm text-on-surface">Proxmox</span>
+<span class="px-3 py-1 bg-surface-container-high border border-outline-variant rounded font-code-sm text-code-sm text-on-surface">MikroTik</span>
+<span class="px-3 py-1 bg-surface-container-high border border-outline-variant rounded font-code-sm text-code-sm text-on-surface">TypeScript</span>
+<span class="px-3 py-1 bg-surface-container-high border border-outline-variant rounded font-code-sm text-code-sm text-on-surface">Python</span>
+<span class="px-3 py-1 bg-surface-container-high border border-outline-variant rounded font-code-sm text-code-sm text-on-surface">n8n</span>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-8 mt-auto bg-surface-container-low border-t border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto gap-gutter">
+<div class="font-body-md text-body-md text-on-surface-variant flex items-center gap-2">
+                © 2024 sys_admin. Made with <span class="material-symbols-outlined text-secondary-fixed-dim text-sm">terminal</span>
+</div>
+<div class="font-label-caps text-label-caps text-primary">
+                SYS_ADMIN_V1.0
+            </div>
+<div class="flex gap-6">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim transition-colors scale-105 transition-transform" href="#">GitHub</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim transition-colors scale-105 transition-transform" href="#">LinkedIn</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim transition-colors scale-105 transition-transform" href="#">Telegram</a>
+</div>
+</div>
+</footer>
+<script>
+        // Typewriter Effect
+        const roles = [
+            "Server Infrastructure", 
+            "DevOps & Docker", 
+            "AI Automation", 
+            "Full-Stack Developer"
+        ];
+        
+        let roleIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        const typewriterElement = document.getElementById('typewriter');
+        
+        function type() {
+            const currentRole = roles[roleIndex];
+            
+            if (isDeleting) {
+                typewriterElement.textContent = currentRole.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typewriterElement.textContent = currentRole.substring(0, charIndex + 1);
+                charIndex++;
+            }
+            
+            let typeSpeed = isDeleting ? 50 : 100;
+            
+            if (!isDeleting && charIndex === currentRole.length) {
+                typeSpeed = 2000; // Pause at end of word
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                roleIndex = (roleIndex + 1) % roles.length;
+                typeSpeed = 500; // Pause before typing next word
+            }
+            
+            setTimeout(type, typeSpeed);
+        }
+        
+        // Start typing effect after short delay
+        setTimeout(type, 1000);
+    </script>
+</body></html>

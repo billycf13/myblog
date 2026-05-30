@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About - whoami</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#0a0e14",
+                        "secondary-fixed-dim": "#00e639",
+                        "error": "#ffb4ab",
+                        "tertiary-fixed": "#f8d8ff",
+                        "on-primary": "#003739",
+                        "primary-fixed": "#63f7ff",
+                        "background": "#10141a",
+                        "on-secondary-container": "#007117",
+                        "surface-container-high": "#262a31",
+                        "primary": "#e9feff",
+                        "surface": "#10141a",
+                        "tertiary-container": "#f5d1ff",
+                        "error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ebb2ff",
+                        "outline-variant": "#3a494a",
+                        "on-primary-fixed": "#002021",
+                        "inverse-on-surface": "#2d3137",
+                        "on-secondary": "#003907",
+                        "secondary": "#ecffe3",
+                        "inverse-surface": "#dfe2eb",
+                        "primary-fixed-dim": "#00dce5",
+                        "on-tertiary-fixed-variant": "#74009f",
+                        "on-tertiary-fixed": "#320047",
+                        "surface-variant": "#31353c",
+                        "inverse-primary": "#00696e",
+                        "on-primary-container": "#006c71",
+                        "surface-tint": "#00dce5",
+                        "secondary-container": "#13ff43",
+                        "surface-dim": "#10141a",
+                        "outline": "#849495",
+                        "surface-bright": "#353940",
+                        "on-tertiary": "#520072",
+                        "on-error-container": "#ffdad6",
+                        "tertiary": "#fff8fb",
+                        "surface-container-highest": "#31353c",
+                        "on-surface-variant": "#b9caca",
+                        "on-tertiary-container": "#9c00d6",
+                        "on-error": "#690005",
+                        "surface-container-low": "#181c22",
+                        "on-secondary-fixed": "#002203",
+                        "on-secondary-fixed-variant": "#00530e",
+                        "primary-container": "#00f5ff",
+                        "surface-container": "#1c2026",
+                        "on-surface": "#dfe2eb",
+                        "secondary-fixed": "#72ff70",
+                        "on-background": "#dfe2eb",
+                        "on-primary-fixed-variant": "#004f53"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "48px",
+                        "container-max": "1200px",
+                        "margin-mobile": "16px",
+                        "base": "8px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["JetBrains Mono"],
+                        "label-caps": ["JetBrains Mono"],
+                        "body-lg": ["Inter"],
+                        "display-hero": ["JetBrains Mono"],
+                        "code-sm": ["JetBrains Mono"],
+                        "headline-lg": ["JetBrains Mono"],
+                        "display-hero-mobile": ["JetBrains Mono"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-hero": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "code-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-hero-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .terminal-glow { box-shadow: 0 0 15px rgba(0, 220, 229, 0.3); }
+        .glass-panel { background: rgba(22, 27, 34, 0.7); backdrop-filter: blur(12px); border: 1px solid #30363d; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col pt-24">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-background/70 backdrop-blur-xl border-b border-outline-variant bg-surface-container-lowest/80 transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary-fixed-dim tracking-tight">
+                sys_admin_v1.0
+            </div>
+<div class="hidden md:flex gap-6">
+<a class="font-headline-md text-headline-md text-primary-fixed-dim border-b-2 border-primary-fixed-dim pb-1" href="#">About</a>
+<a class="font-headline-md text-headline-md text-on-surface-variant hover:text-primary-fixed-dim hover:underline decoration-secondary-fixed-dim underline-offset-8 transition-colors duration-200" href="#">Work</a>
+<a class="font-headline-md text-headline-md text-on-surface-variant hover:text-primary-fixed-dim hover:underline decoration-secondary-fixed-dim underline-offset-8 transition-colors duration-200" href="#">Blog</a>
+<a class="font-headline-md text-headline-md text-on-surface-variant hover:text-primary-fixed-dim hover:underline decoration-secondary-fixed-dim underline-offset-8 transition-colors duration-200" href="#">Contact</a>
+</div>
+<div class="flex items-center text-secondary-fixed-dim cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dark_mode</span>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full py-12">
+<!-- Terminal Header -->
+<div class="mb-12">
+<h1 class="font-display-hero-mobile md:font-display-hero text-display-hero-mobile md:text-display-hero text-primary-fixed-dim flex items-center">
+<span class="text-secondary-fixed-dim mr-4">~</span>$ whoami<span class="animate-pulse ml-2">_</span>
+</h1>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Bio Section -->
+<div class="lg:col-span-7 space-y-8">
+<div class="glass-panel p-8 rounded">
+<p class="font-body-lg text-body-lg text-on-surface mb-6 leading-relaxed">
+                        I build, break, and secure infrastructure. My focus lies at the intersection of robust system administration and modern DevOps practices. I specialize in crafting automated, resilient environments that scale predictably.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        From bare-metal provisioning to complex container orchestration, I believe in Infrastructure as Code and the principle of least privilege. When I'm not configuring routing protocols or writing deployment scripts, I'm exploring the possibilities of AI agent integration within traditional operational workflows.
+                    </p>
+</div>
+<!-- Skills Bento Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="glass-panel p-6 rounded">
+<h3 class="font-headline-md text-headline-md text-secondary-fixed-dim mb-4">Infrastructure</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-bright text-on-surface font-code-sm text-code-sm rounded border border-outline-variant">Proxmox</span>
+<span class="px-3 py-1 bg-surface-bright text-on-surface font-code-sm text-code-sm rounded border border-outline-variant">MikroTik</span>
+<span class="px-3 py-1 bg-surface-bright text-on-surface font-code-sm text-code-sm rounded border border-outline-variant">Raspberry Pi</span>
+</div>
+</div>
+<div class="glass-panel p-6 rounded">
+<h3 class="font-headline-md text-headline-md text-primary-fixed-dim mb-4">DevOps</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-bright text-on-surface font-code-sm text-code-sm rounded border border-outline-variant">Docker</span>
+<span class="px-3 py-1 bg-surface-bright text-on-surface font-code-sm text-code-sm rounded border border-outline-variant">CI/CD</span>
+<span class="px-3 py-1 bg-surface-bright text-on-surface font-code-sm text-code-sm rounded border border-outline-variant">Linux</span>
+</div>
+</div>
+<div class="glass-panel p-6 rounded">
+<h3 class="font-headline-md text-headline-md text-tertiary-fixed-dim mb-4">Programming</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-bright text-on-surface font-code-sm text-code-sm rounded border border-outline-variant">TypeScript</span>
+<span class="px-3 py-1 bg-surface-bright text-on-surface font-code-sm text-code-sm rounded border border-outline-variant">Python</span>
+<span class="px-3 py-1 bg-surface-bright text-on-surface font-code-sm text-code-sm rounded border border-outline-variant">Web Scraping</span>
+</div>
+</div>
+<div class="glass-panel p-6 rounded">
+<h3 class="font-headline-md text-headline-md text-error mb-4">Automation</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-bright text-on-surface font-code-sm text-code-sm rounded border border-outline-variant">n8n</span>
+<span class="px-3 py-1 bg-surface-bright text-on-surface font-code-sm text-code-sm rounded border border-outline-variant">AI Agents</span>
+<span class="px-3 py-1 bg-surface-bright text-on-surface font-code-sm text-code-sm rounded border border-outline-variant">Python Scripts</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Experience Timeline -->
+<div class="lg:col-span-5">
+<div class="glass-panel p-8 rounded h-full">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-8 border-b border-outline-variant pb-4">sys.log</h2>
+<div class="relative pl-6 space-y-8 before:content-[''] before:absolute before:left-[11px] before:top-2 before:bottom-2 before:w-px before:bg-outline-variant">
+<!-- Timeline Item -->
+<div class="relative">
+<div class="absolute -left-[30px] top-1.5 w-3 h-3 rounded-full bg-secondary-fixed-dim terminal-glow"></div>
+<div class="font-label-caps text-label-caps text-outline mb-1">2021 - PRESENT</div>
+<h4 class="font-headline-md text-headline-md text-primary-fixed-dim">Senior Infrastructure Engineer</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Architecting hybrid-cloud solutions and managing automated deployment pipelines for enterprise applications.</p>
+</div>
+<!-- Timeline Item -->
+<div class="relative">
+<div class="absolute -left-[30px] top-1.5 w-3 h-3 rounded-full bg-surface-bright border border-outline-variant"></div>
+<div class="font-label-caps text-label-caps text-outline mb-1">2018 - 2021</div>
+<h4 class="font-headline-md text-headline-md text-on-surface">Systems Administrator</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Maintained physical server racks, managed network routing, and implemented strict security protocols.</p>
+</div>
+<!-- Timeline Item -->
+<div class="relative">
+<div class="absolute -left-[30px] top-1.5 w-3 h-3 rounded-full bg-surface-bright border border-outline-variant"></div>
+<div class="font-label-caps text-label-caps text-outline mb-1">2015 - 2018</div>
+<h4 class="font-headline-md text-headline-md text-on-surface">Junior DevOps Tech</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Started journey with bash scripting and containerizing legacy applications.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-8 mt-auto border-t border-outline-variant bg-surface-container-low flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop gap-gutter">
+<div class="font-label-caps text-label-caps text-primary">
+            © 2024 sys_admin. Made with <span class="material-symbols-outlined align-middle" style="font-size: 16px;">terminal</span>
+</div>
+<div class="flex gap-6">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim transition-colors scale-105 transition-transform" href="#">GitHub</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim transition-colors scale-105 transition-transform" href="#">LinkedIn</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim transition-colors scale-105 transition-transform" href="#">Telegram</a>
+</div>
+</footer>
+</body></html>

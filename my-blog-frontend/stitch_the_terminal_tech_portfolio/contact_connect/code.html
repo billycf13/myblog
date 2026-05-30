@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact | sys_admin_v1.0</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&amp;family=Inter:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#0a0e14",
+                        "secondary-fixed-dim": "#00e639",
+                        "error": "#ffb4ab",
+                        "tertiary-fixed": "#f8d8ff",
+                        "on-primary": "#003739",
+                        "primary-fixed": "#63f7ff",
+                        "background": "#10141a",
+                        "on-secondary-container": "#007117",
+                        "surface-container-high": "#262a31",
+                        "primary": "#e9feff",
+                        "surface": "#10141a",
+                        "tertiary-container": "#f5d1ff",
+                        "error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ebb2ff",
+                        "outline-variant": "#3a494a",
+                        "on-primary-fixed": "#002021",
+                        "inverse-on-surface": "#2d3137",
+                        "on-secondary": "#003907",
+                        "secondary": "#ecffe3",
+                        "inverse-surface": "#dfe2eb",
+                        "primary-fixed-dim": "#00dce5",
+                        "on-tertiary-fixed-variant": "#74009f",
+                        "on-tertiary-fixed": "#320047",
+                        "surface-variant": "#31353c",
+                        "inverse-primary": "#00696e",
+                        "on-primary-container": "#006c71",
+                        "surface-tint": "#00dce5",
+                        "secondary-container": "#13ff43",
+                        "surface-dim": "#10141a",
+                        "outline": "#849495",
+                        "surface-bright": "#353940",
+                        "on-tertiary": "#520072",
+                        "on-error-container": "#ffdad6",
+                        "tertiary": "#fff8fb",
+                        "surface-container-highest": "#31353c",
+                        "on-surface-variant": "#b9caca",
+                        "on-tertiary-container": "#9c00d6",
+                        "on-error": "#690005",
+                        "surface-container-low": "#181c22",
+                        "on-secondary-fixed": "#002203",
+                        "on-secondary-fixed-variant": "#00530e",
+                        "primary-container": "#00f5ff",
+                        "surface-container": "#1c2026",
+                        "on-surface": "#dfe2eb",
+                        "secondary-fixed": "#72ff70",
+                        "on-background": "#dfe2eb",
+                        "on-primary-fixed-variant": "#004f53"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "48px",
+                        "container-max": "1200px",
+                        "margin-mobile": "16px",
+                        "base": "8px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["JetBrains Mono"],
+                        "label-caps": ["JetBrains Mono"],
+                        "body-lg": ["Inter"],
+                        "display-hero": ["JetBrains Mono"],
+                        "code-sm": ["JetBrains Mono"],
+                        "headline-lg": ["JetBrains Mono"],
+                        "display-hero-mobile": ["JetBrains Mono"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-hero": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "code-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-hero-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glow-input:focus {
+            box-shadow: 0 0 15px rgba(0, 245, 255, 0.3);
+            border-color: #00f5ff;
+        }
+        @keyframes pulse-green {
+            0% { box-shadow: 0 0 0 0 rgba(0, 230, 57, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(0, 230, 57, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 230, 57, 0); }
+        }
+        .status-pulse {
+            animation: pulse-green 2s infinite;
+        }
+    </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface flex flex-col min-h-screen antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-background/70 backdrop-blur-xl border-b border-outline-variant transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<a class="font-headline-md text-headline-md font-bold text-primary-fixed-dim tracking-tight" href="#">sys_admin_v1.0</a>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-headline-md text-headline-md text-on-surface-variant hover:text-primary-fixed-dim transition-colors duration-200" href="#">About</a>
+<a class="font-headline-md text-headline-md text-on-surface-variant hover:text-primary-fixed-dim transition-colors duration-200" href="#">Work</a>
+<a class="font-headline-md text-headline-md text-on-surface-variant hover:text-primary-fixed-dim transition-colors duration-200" href="#">Blog</a>
+<a class="font-headline-md text-headline-md text-primary-fixed-dim border-b-2 border-primary-fixed-dim pb-1" href="#">Contact</a>
+</div>
+<div class="flex items-center">
+<button aria-label="dark_mode" class="text-secondary-fixed-dim hover:text-primary-fixed-dim transition-colors">
+<span class="material-symbols-outlined" data-icon="dark_mode">dark_mode</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow pt-32 pb-16 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Header -->
+<div class="col-span-1 md:col-span-12 mb-12">
+<h1 class="font-display-hero-mobile md:font-display-hero text-display-hero-mobile md:text-display-hero text-on-surface">
+<span class="text-secondary-fixed-dim">user@sysadmin:~$</span> ping -c 4 engineer
+            </h1>
+</div>
+<!-- Contact Form (Left Column) -->
+<div class="col-span-1 md:col-span-7 bg-surface-container-high/50 backdrop-blur-md border border-outline-variant p-8 rounded">
+<form class="space-y-6 flex flex-col">
+<div>
+<label class="font-code-sm text-code-sm text-on-surface-variant block mb-2" for="name">Name</label>
+<input class="w-full bg-surface-container-lowest border-b border-outline-variant text-on-surface font-body-md text-body-md px-4 py-3 focus:outline-none focus:ring-0 glow-input transition-all" id="name" name="name" placeholder="John Doe" type="text"/>
+</div>
+<div>
+<label class="font-code-sm text-code-sm text-on-surface-variant block mb-2" for="email">Email</label>
+<input class="w-full bg-surface-container-lowest border-b border-outline-variant text-on-surface font-body-md text-body-md px-4 py-3 focus:outline-none focus:ring-0 glow-input transition-all" id="email" name="email" placeholder="john@example.com" type="email"/>
+</div>
+<div>
+<label class="font-code-sm text-code-sm text-on-surface-variant block mb-2" for="message">Message</label>
+<textarea class="w-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md px-4 py-3 focus:outline-none focus:ring-0 glow-input transition-all resize-none" id="message" name="message" placeholder="Enter your message..." rows="4"></textarea>
+</div>
+<button class="self-end bg-primary-fixed-dim/20 text-primary-fixed-dim border border-primary-fixed-dim px-8 py-3 font-code-sm text-code-sm hover:bg-primary-fixed-dim/30 transition-colors shadow-[0_0_15px_rgba(0,220,229,0.3)]" type="submit">
+                    SEND_PACKET
+                </button>
+</form>
+</div>
+<!-- Status & Socials (Right Column) -->
+<div class="col-span-1 md:col-span-5 flex flex-col gap-8">
+<!-- Status Indicator -->
+<div class="bg-surface-container-low border border-outline-variant p-6 rounded flex items-center gap-4">
+<div class="w-4 h-4 rounded-full bg-secondary-fixed-dim status-pulse"></div>
+<div>
+<p class="font-code-sm text-code-sm text-on-surface-variant uppercase tracking-wider">Status</p>
+<p class="font-body-lg text-body-lg text-secondary-fixed-dim">Available for collaboration</p>
+</div>
+</div>
+<!-- Social Links -->
+<div class="bg-surface-container-low border border-outline-variant p-6 rounded flex-grow">
+<p class="font-code-sm text-code-sm text-on-surface-variant uppercase tracking-wider mb-6">Connect</p>
+<div class="flex flex-col gap-4">
+<a class="flex items-center gap-4 p-4 border border-outline-variant hover:border-primary-fixed-dim hover:text-primary-fixed-dim transition-all group" href="#">
+<span class="material-symbols-outlined text-3xl group-hover:shadow-[0_0_15px_rgba(0,220,229,0.3)] rounded-full transition-shadow" data-icon="code">code</span>
+<span class="font-headline-md text-headline-md">GitHub</span>
+</a>
+<a class="flex items-center gap-4 p-4 border border-outline-variant hover:border-primary-fixed-dim hover:text-primary-fixed-dim transition-all group" href="#">
+<span class="material-symbols-outlined text-3xl group-hover:shadow-[0_0_15px_rgba(0,220,229,0.3)] rounded-full transition-shadow" data-icon="work">work</span>
+<span class="font-headline-md text-headline-md">LinkedIn</span>
+</a>
+<a class="flex items-center gap-4 p-4 border border-outline-variant hover:border-primary-fixed-dim hover:text-primary-fixed-dim transition-all group" href="#">
+<span class="material-symbols-outlined text-3xl group-hover:shadow-[0_0_15px_rgba(0,220,229,0.3)] rounded-full transition-shadow" data-icon="send">send</span>
+<span class="font-headline-md text-headline-md">Telegram</span>
+</a>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-8 mt-auto bg-surface-container-low border-t border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop gap-gutter max-w-container-max mx-auto">
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 sys_admin. Made with <span class="material-symbols-outlined align-middle" data-icon="terminal">terminal</span></p>
+<div class="flex gap-4">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim transition-colors scale-105" href="#">GitHub</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim transition-colors scale-105" href="#">LinkedIn</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim transition-colors scale-105" href="#">Telegram</a>
+</div>
+<div class="font-label-caps text-label-caps text-primary">sys_admin_v1.0</div>
+</div>
+</footer>
+</body></html>
